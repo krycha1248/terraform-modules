@@ -14,7 +14,7 @@ resource "ovh_cloud_project_kube" "cluster" {
 resource "ovh_cloud_project_kube_nodepool" "node_pool_1" {
   service_name  = ovh_cloud_project_kube.cluster.service_name
   kube_id       = ovh_cloud_project_kube.cluster.id
-  name          = var.node_pool_name
+  name          = "${var.node_pool_name}-${var.node_pool_flavor}"
   flavor_name   = var.node_pool_flavor
   desired_nodes = var.node_pool_desired_nodes
   

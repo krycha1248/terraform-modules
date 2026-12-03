@@ -17,4 +17,8 @@ resource "ovh_cloud_project_kube_nodepool" "node_pool_1" {
   name          = var.node_pool_name
   flavor_name   = var.node_pool_flavor
   desired_nodes = var.node_pool_desired_nodes
+  
+  lifecycle {
+    create_before_destroy = true
+  }
 }

@@ -57,3 +57,9 @@ variable "deploy_cnpg" {
   type        = bool
   default     = false
 }
+
+variable "deploy_percona_psql" {
+  description = "Flag to determine whether to deploy Percona PostgreSQL Operator."
+  type        = bool
+  default     = false
+}

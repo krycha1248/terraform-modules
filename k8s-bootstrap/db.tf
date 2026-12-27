@@ -31,4 +31,8 @@ resource "helm_release" "percona_psql" {
   create_namespace = true
   wait             = true
   timeout          = 600
+
+  values = [yamlencode({
+      watchAllNamespaces = true
+    })]
 }

@@ -7,7 +7,7 @@ output "region_name" {
 }
 
 output "bucket_name" {
-  value = ovh_cloud_project_storage.storage.name
+  value = ovh_cloud_storage_object_bucket.storage.name
 }
 
 output "access_key_id" {

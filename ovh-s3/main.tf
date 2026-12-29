@@ -4,7 +4,7 @@ resource "ovh_cloud_storage_object_bucket" "storage" {
   name         = var.bucket_name
 
   encryption = {
-    sse_algorithm = "AES256"
+    algorithm = "AES256"
   }
 
   versioning = {

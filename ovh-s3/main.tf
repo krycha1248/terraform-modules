@@ -1,6 +1,6 @@
-resource "ovh_cloud_project_storage" "storage" {
+resource "ovh_cloud_storage_object_bucket" "storage" {
   service_name = var.service_name
-  region_name  = var.region_name
+  region       = var.region_name
   name         = var.bucket_name
 
   encryption = {

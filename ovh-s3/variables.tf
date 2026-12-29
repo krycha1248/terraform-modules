@@ -22,10 +22,10 @@ variable "versioning_enabled" {
   description = "Enable versioning for the storage bucket"
   type        = string
   nullable    = false
-  default     = "enabled"
+  default     = "ENABLED"
   validation {
-    condition     = contains(["enabled", "disabled"], var.versioning_enabled)
-    error_message = "versioning_enabled must be either 'enabled' or 'disabled'."
+    condition     = contains(["ENABLED", "DISABLED", "SUSPENDED"], var.versioning_enabled)
+    error_message = "versioning_enabled must be either 'ENABLED', 'DISABLED' or 'SUSPENDED'."
   }
 }
 
